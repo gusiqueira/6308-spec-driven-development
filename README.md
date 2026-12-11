@@ -1,6 +1,6 @@
 # API E-commerce Node.js
 
-API RESTful modular construída com Node.js, Express, Prisma (PostgreSQL) e Redis.
+API RESTful modular construída com Node.js, Express, Prisma (PostgreSQL) e Redis. Todo sistema roda em docker para mantermos o mesmo ambiente.
 
 ## Pré-requisitos
 
@@ -62,6 +62,12 @@ npm run migrate
 - **src/modules**: Contém a lógica de negócio dividida por domínio (Auth, Cart, Users, etc).
 - **src/config**: Configurações de DB, Redis, Logger.
 - **src/middlewares**: Middlewares globais (Erro, Auth, Logging).
+
+## Documentação Técnica
+
+- [Arquitetura do Sistema](docs/ARQUITETURA_DO_SISTEMA.md): padrões, regras, dependências, riscos e catálogo de débitos (DT-xx)
+- [Objetivo do Sistema](docs/OBJETIVO_DO_SISTEMA.md): propósito, atores, fluxos de negócio e visão de produto
+- [Índice de Módulos](src/modules/README.md): cada pasta relevante (`src/*`, `src/modules/*`, `prisma/`) tem seu próprio `README.md`
 
 ## Endpoints Principais
 
